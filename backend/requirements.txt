@@ -1,0 +1,82 @@
+# Core Flask Framework
+flask==2.3.3
+werkzeug==2.3.7
+jinja2==3.1.6
+markupsafe==3.0.2
+itsdangerous==2.2.0
+click==8.2.1
+blinker==1.9.0
+
+# Database
+flask-sqlalchemy==3.1.1
+sqlalchemy==2.0.41
+greenlet==3.2.3
+
+# Authentication & Security
+flask-jwt-extended==4.4.4
+pyjwt==2.10.1
+flask-login==0.6.3
+flask-principal==0.4.0
+flask-wtf==1.2.2
+wtforms==3.2.1
+email-validator==2.2.0
+
+# API & REST
+flask-restful==0.3.10
+flask-cors==6.0.1
+aniso8601==10.0.1
+
+# Caching
+flask-caching==2.3.1
+cachelib==0.13.0
+
+# Background Tasks & Queue
+celery==5.5.3
+redis==7.0.1
+kombu==5.5.4
+amqp==5.3.1
+billiard==4.2.2
+vine==5.1.0
+
+# Email & Notifications
+libpass==1.9.1.post0
+mailhog==0.1.1
+
+# Environment & Configuration
+python-dotenv==1.1.1
+dotenv==0.9.9
+
+# HTTP & Networking
+requests==2.32.5
+urllib3==2.5.0
+charset-normalizer==3.4.4
+idna==3.10
+certifi==2025.11.12
+
+# Date & Time Handling
+python-dateutil==2.9.0.post0
+pytz==2025.2
+tzdata==2025.2
+
+# Utilities
+six==1.17.0
+packaging==25.0
+typing-extensions==4.14.1
+importlib-resources==6.5.2
+
+# CLI & Development Tools
+prompt-toolkit==3.0.52
+wcwidth==0.2.14
+click-didyoumean==0.3.1
+click-plugins==1.1.1.2
+click-repl==0.3.0
+
+# Data Processing
+dataclass-wizard==0.22.3
+dnspython==2.7.0
+
+# Charting (for analytics)
+chartjs==1.2
+
+# PDF Generation
+fpdf2
